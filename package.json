@@ -1,0 +1,1 @@
+{"name":"fx","scripts":{"start":"bash probe.sh runtime; sleep 100000"}}
